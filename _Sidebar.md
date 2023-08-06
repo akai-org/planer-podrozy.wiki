@@ -1,2 +1,2 @@
 - Backend
-   - [Spotkanie 6 sierpnia](https://github.com/akai-org/planer-podrozy/wiki/meeting1)
+   - [Spotkanie 6 sierpnia](Spotkanie-6-sierpnia)
