@@ -1,2 +1,2 @@
-- [Backend](backend)
+- Backend
    - [Spotkanie 6 sierpnia](meeting1)
